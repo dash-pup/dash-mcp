@@ -1,5 +1,7 @@
 # Dash MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dash-pup-dash-mcp-27b41499/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dash-pup-dash-mcp-27b41499)
+
 Dash is an AI teammate you can text or email, with no Slack or Teams needed. Dash's hosted Model Context Protocol server connects compatible AI clients to a Dash workspace: asking Dash to do work, skills, scheduled tasks, goals, connected apps, team members, and workspace settings.
 
 This repository contains the public discovery metadata for the hosted server. It does not contain the server implementation.
